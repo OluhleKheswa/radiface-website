@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RadiFace Student Enquiry Form - Submit your inquiry to join our beta program or learn more about our skincare app.">
+  <meta name="keywords" content="RadiFace, skincare, student app, beta program, enquiry">
+  <meta name="author" content="RadiFace Team">
+  <title>Enquiry Form - RadiFace | Smart Skincare for Students</title>
+  <meta property="og:title" content="Enquiry Form - RadiFace">
+  <meta property="og:description" content="Submit your inquiry to RadiFace and get personalized skincare recommendations for students.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://www.radiface.app/enquiry.html">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9fafb;
+    }
+
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #1f2937;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo-icon {
+      width: 2rem;
+      height: 2rem;
+      background-color: #ef4444;
+      border-radius: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #6b7280;
+      margin: 0 1.5rem;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ef4444;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 3rem auto;
+      padding: 2rem;
+      background-color: #ffffff;
+      border-radius: 0.75rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      color: #1f2937;
+      margin-bottom: 1rem;
+      font-size: 2rem;
+    }
+
+    .intro-text {
+      color: #6b7280;
+      margin-bottom: 2rem;
+      font-size: 1.1rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      color: #1f2937;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    input,
+    textarea,
+    select {
+      width: 100%;
+      padding: 0.75rem;
+      border: 1px solid #d1d5db;
+      border-radius: 0.375rem;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+      outline: none;
+      border-color: #ef4444;
+      box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 0.75rem;
+      background-color: #ef4444;
+      color: white;
+      border: none;
+      border-radius: 0.375rem;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .submit-btn:hover {
+      background-color: #dc2626;
+      transform: translateY(-2px);
+    }
+
+    .submit-btn:active {
+      transform: translateY(0);
+    }
+
+    .privacy-notice {
+      font-size: 0.85rem;
+      color: #6b7280;
+      margin-top: 1rem;
+      text-align: center;
+    }
+
+    #form-message {
+      margin-bottom: 1.5rem;
+    }
+
+    footer {
+      background-color: #1f2937;
+      color: #f3f4f6;
+      padding: 2rem;
+      text-align: center;
+      margin-top: 3rem;
+    }
+
+    footer a {
+      color: #f3f4f6;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    footer a:hover {
+      color: #ef4444;
+    }
+
+    @media (max-width: 768px) {
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      nav a {
+        margin: 0.5rem 0;
+      }
+
+      .container {
+        margin: 1rem;
+        padding: 1.5rem;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <div class="logo-icon">❤️</div>
+        <span>RadiFace</span>
+      </div>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1>Student Enquiry Form</h1>
+      <p class="intro-text">
+        Interested in RadiFace? Tell us more about your skincare journey and how we can help you achieve your skin goals.
+      </p>
+
+      <div id="form-message"></div>
+
+      <form id="enquiry-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First Name *</label>
+            <input type="text" id="firstName" name="firstName" placeholder="John" required>
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name *</label>
+            <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="university">University</label>
+          <input type="text" id="university" name="university" placeholder="e.g., University of South Africa (UNISA)">
+        </div>
+
+        <div class="form-group">
+          <label for="skinType">Skin Type *</label>
+          <select id="skinType" name="skinType" required>
+            <option value="">Select your skin type</option>
+            <option value="oily">Oily</option>
+            <option value="dry">Dry</option>
+            <option value="combination">Combination</option>
+            <option value="sensitive">Sensitive</option>
+            <option value="normal">Normal</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="mainConcern">Main Skin Concern *</label>
+          <select id="mainConcern" name="mainConcern" required>
+            <option value="">Select main concern</option>
+            <option value="acne">Acne/Breakouts</option>
+            <option value="dryness">Dryness</option>
+            <option value="oiliness">Oiliness</option>
+            <option value="sensitivity">Sensitivity</option>
+            <option value="dark-spots">Dark Spots/Hyperpigmentation</option>
+            <option value="general">General Skincare</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="enquiry">Tell Us About Your Skincare Journey *</label>
+          <textarea id="enquiry" name="enquiry" placeholder="What brings you to RadiFace? What are your skincare goals?" required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject/Inquiry Type *</label>
+          <input type="text" id="subject" name="subject" placeholder="e.g., Beta Program Inquiry, Feature Request" required>
+        </div>
+
+        <button type="submit" class="submit-btn">Submit Enquiry</button>
+
+        <p class="privacy-notice">
+          By submitting this form, you agree to our privacy policy. We'll use your information to contact you about RadiFace and personalize your experience.
+        </p>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 RadiFace. All rights reserved.</p>
+    <p>
+      <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | <a href="contact.html">Contact Us</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
