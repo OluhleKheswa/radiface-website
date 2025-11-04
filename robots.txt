@@ -1,0 +1,23 @@
+# RadiFace Web Application Robots.txt
+# This file tells search engines how to crawl and index the website
+
+User-agent: *
+Allow: /
+Disallow: /private/
+Disallow: /admin/
+Disallow: /cgi-bin/
+
+# Specific rules for search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://www.radiface.app/sitemap.xml
+
+# Comment: This robots.txt allows most search engines to crawl the site
+# Disallow directives prevent indexing of private/admin sections
